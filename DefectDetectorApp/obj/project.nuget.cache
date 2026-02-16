@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "nctenD9DWfw=",
+  "success": true,
+  "projectFilePath": "/home/newbee/prjs/ai/DefectDetector/DefectDetectorApp/DefectDetectorApp.csproj",
+  "expectedPackageFiles": [
+    "/home/newbee/.nuget/packages/microsoft.ml.onnxruntime/1.23.2/microsoft.ml.onnxruntime.1.23.2.nupkg.sha512",
+    "/home/newbee/.nuget/packages/microsoft.ml.onnxruntime.managed/1.23.2/microsoft.ml.onnxruntime.managed.1.23.2.nupkg.sha512",
+    "/home/newbee/.nuget/packages/opencvsharp4/4.13.0.20260214/opencvsharp4.4.13.0.20260214.nupkg.sha512",
+    "/home/newbee/.nuget/packages/opencvsharp4.official.runtime.linux-x64/4.13.0.20260214/opencvsharp4.official.runtime.linux-x64.4.13.0.20260214.nupkg.sha512",
+    "/home/newbee/.nuget/packages/sdcb.opencvsharp4.mini.runtime.ubuntu.22.04-x64/4.11.0.35/sdcb.opencvsharp4.mini.runtime.ubuntu.22.04-x64.4.11.0.35.nupkg.sha512",
+    "/home/newbee/.nuget/packages/system.numerics.tensors/9.0.0/system.numerics.tensors.9.0.0.nupkg.sha512",
+    "/home/newbee/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

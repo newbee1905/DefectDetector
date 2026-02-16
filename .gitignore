@@ -1,0 +1,16 @@
+# Python-generated files
+DefectDetectorModel/__pycache__/
+DefectDetectorModel/*.py[oc]
+DefectDetectorModel/build/
+DefectDetectorModel/dist/
+DefectDetectorModel/wheels/
+DefectDetectorModel/*.egg-info
+
+# Virtual environments
+DefectDetectorModel/.venv
+DefectDetectorModel/runs
+DefectDetectorModel/PCB-Defect*
+DefectDetectorModel/*.pt
+
+DefectDetectorApp/bin
+DefectDetectorApp/obj
